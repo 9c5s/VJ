@@ -52,7 +52,7 @@ wheels = [
 
 [[package]]
 name = "ffmpeg-normalize"
-version = "1.45.4"
+version = "1.46.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ffmpeg-progress-yield" },
@@ -60,9 +60,9 @@ dependencies = [
     { name = "rich" },
     { name = "rich-argparse" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c9/f5/7231227b1d5b6c59edaf52f6496c0b48df21e153e930130a8476b837306c/ffmpeg_normalize-1.45.4.tar.gz", hash = "sha256:663bec633d133e275f44458b34acdef9cbfb2de3fc9d0f3ecc99609ce6682f5f", size = 57345, upload-time = "2026-11-28T19:32:29.527Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c9/fa/0ef49f073acbfb65a20695312d2a34fa477c2b5d642c283e60295c8df624/ffmpeg_normalize-1.46.0.tar.gz", hash = "sha256:ccdce873078332bf1da6031cf7780b85b2c3065a86a91385deff9f322b97142b", size = 60019, upload-time = "2026-12-03T19:19:40.787Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5b/3d/865c790a3ffcaa6501ef4fd756c6421a9f5fcfb86a0b1a2b43002783ae70/ffmpeg_normalize-1.45.4-py3-none-any.whl", hash = "sha256:5c0842acab669e4691c0f74468ba12d29c1eafcf2125bf201db291aef6a088c8", size = 62600, upload-time = "2026-11-28T19:32:28.17Z" },
+    { url = "https://files.pythonhosted.org/packages/5f/c8/5ebc9f51150e19fb8ecccbea9b7e367516f0cf75f792e79e5c0ac759a293/ffmpeg_normalize-1.46.0-py3-none-any.whl", hash = "sha256:00565a678a3ebc487a5e82deeb0f4f08f17ee9c4f5b1df86522716d2804f53a8", size = 65340, upload-time = "2026-12-03T19:19:39.397Z" },
 ]
 
 [[package]]
